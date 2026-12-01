@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for NP versus the Existential T
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/np-versus-existential-theory-of-reals/#step-pm-144-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/np-versus-existential-theory-of-reals/pm-144-formalize|Formalize NP versus the Existential Theory of the Reals in Lean 4]]
+
+### Unlocks
+
+- [[programs/np-versus-existential-theory-of-reals/frt_b7139823ae4a|Push the frontier: NP versus the Existential Theory of the Reals]]
 
 <!-- agihome:end -->
 

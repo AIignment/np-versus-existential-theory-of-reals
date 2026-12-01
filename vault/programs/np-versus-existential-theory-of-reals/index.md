@@ -27,6 +27,8 @@ Determine whether every problem decidable in the existential theory of the reals
 
 - [[programs/np-versus-existential-theory-of-reals/pm-144-formalize|Formalize NP versus the Existential Theory of the Reals in Lean 4]] `verified` · w20
 - [[programs/np-versus-existential-theory-of-reals/pm-144-frontier|Map barriers, subcases & attack frontier for NP versus the Existential Theory of the Reals]] `verified` · w30
+- [[programs/np-versus-existential-theory-of-reals/frt_b7139823ae4a|Push the frontier: NP versus the Existential Theory of the Reals]] `verified` · w60
+- [[programs/np-versus-existential-theory-of-reals/task_bdbf23328a2ecb15|Test explicit witness length even in the quadratic gate normal form]] `verified` · w10
 
 <!-- agihome:end -->
 
